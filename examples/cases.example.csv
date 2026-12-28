@@ -1,0 +1,4 @@
+id,subject,split,scattering,retardance,labels
+case_001,donor_001,train,../private_data/case_001_scattering.nii.gz,../private_data/case_001_retardance.nii.gz,
+case_002,donor_002,train,../private_data/case_002_scattering.nii.gz,,../private_data/case_002_partial.nii.gz
+case_003,donor_003,val,../private_data/case_003_scattering.nii.gz,../private_data/case_003_retardance.nii.gz,

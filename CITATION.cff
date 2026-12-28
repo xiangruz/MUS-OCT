@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated manuscript and the software release."
+title: "MUS-OCT: Multi-resolution U-Nets Semi-supervised for OCT data"
+type: software
+version: 0.1.0
+authors:
+  - family-names: Zeng
+    given-names: Xiangrui
+  - family-names: Hyman
+    given-names: Mackenzie
+  - family-names: Clickner
+    given-names: Christopher
+  - family-names: McKenzie
+    given-names: Allison
+  - family-names: Chollet
+    given-names: Etienne
+  - family-names: Magnain
+    given-names: Caroline
+  - family-names: Iglesias
+    given-names: Juan Eugenio
+  - family-names: Fischl
+    given-names: Bruce
+  - family-names: Wang
+    given-names: Hui
+preferred-citation:
+  type: unpublished
+  title: "Automatic segmentation of gray matter and white matter in optical coherence tomography through semi-supervised learning"
+  authors:
+    - family-names: Zeng
+      given-names: Xiangrui
+    - family-names: Hyman
+      given-names: Mackenzie
+    - family-names: Clickner
+      given-names: Christopher
+    - family-names: McKenzie
+      given-names: Allison
+    - family-names: Chollet
+      given-names: Etienne
+    - family-names: Magnain
+      given-names: Caroline
+    - family-names: Iglesias
+      given-names: Juan Eugenio
+    - family-names: Fischl
+      given-names: Bruce
+    - family-names: Wang
+      given-names: Hui

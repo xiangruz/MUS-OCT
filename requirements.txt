@@ -1,0 +1,11 @@
+# PyTorch 2.2.2 should be installed first with the appropriate CUDA/CPU wheel.
+torch==2.2.2
+numpy==1.26.4
+scipy==1.13.1
+scikit-learn==1.5.2
+h5py==3.11.0
+nibabel==5.2.1
+cornucopia==0.5.1
+torch-interpol==0.3.0
+torch-distmap==0.3.0
+tqdm>=4.66,<5

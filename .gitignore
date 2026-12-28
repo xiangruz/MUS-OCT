@@ -1,0 +1,41 @@
+# Local environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+.env
+.env.*
+# Private imaging, labels, manifests, split lists, prepared patches, predictions
+data/
+private_data/
+prepared/
+outputs/
+runs/
+checkpoints/
+predictions/
+demo_data/
+scratch/
+*.csv
+!examples/cases.example.csv
+*.h5
+*.hdf5
+*.nii
+*.nii.gz
+*.mgh
+*.mgz
+*.mat
+*.tif
+*.tiff
+*.nrrd
+*.dcm
+*.pth
+*.pt
+*.ckpt
+*.bin
+*.log
+*.tmp
+# Never accidentally distribute local zip archives
+*.zip
